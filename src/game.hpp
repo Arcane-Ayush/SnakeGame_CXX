@@ -40,5 +40,5 @@ void print_score();
 void enable_raw_mode();
 void disable_raw_mode();
 bool kb_hit();
-char getch();
+char read_char();
 void handle_input(int ch);

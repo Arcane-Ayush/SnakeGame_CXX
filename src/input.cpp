@@ -4,7 +4,7 @@
 
 #ifdef _WIN32
 #include <conio.h>
-char getch() {
+char read_char() {
     return _getch();
 }
 bool kb_hit(){
@@ -41,7 +41,7 @@ bool kb_hit(){
     return select(STDIN_FILENO + 1 , &fds , nullptr , nullptr , &tv) > 0;
 }
 
-char getch() {
+char read_char() {
     return std::getchar();
 }
 #endif

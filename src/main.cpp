@@ -27,7 +27,7 @@ int main() {
         fill_board();
         
         while(kb_hit()){
-            int ch = getch();
+            int ch = read_char();
             handle_input(ch);
         };
         
